@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   update:
+    timeout-minutes: 20
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
